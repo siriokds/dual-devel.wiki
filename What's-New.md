@@ -23,8 +23,8 @@ working together with the Mac**: the Dock, notifications, the Finder, Share and 
 <tr>
 <td width="25%" align="center"><b>29</b><br><sub>changes</sub></td>
 <td width="25%" align="center"><b>18</b><br><sub>UI</sub></td>
-<td width="25%" align="center"><b>7</b><br><sub>macOS integration</sub></td>
-<td width="25%" align="center"><b>4</b><br><sub>UI fixes</sub></td>
+<td width="25%" align="center"><b>7</b><br><sub>macOS&nbsp;integration</sub></td>
+<td width="25%" align="center"><b>4</b><br><sub>UI&nbsp;fixes</sub></td>
 </tr>
 </table>
 </div>
