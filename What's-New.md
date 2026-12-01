@@ -21,10 +21,10 @@ working together with the Mac**: the Dock, notifications, the Finder, Share and 
 <div align="center">
 <table>
 <tr>
-<td width="25%" align="center"><h3>29</h3><sub>changes</sub></td>
-<td width="25%" align="center"><h3>18</h3><sub>UI</sub></td>
-<td width="25%" align="center"><h3>7</h3><sub>macOS integration</sub></td>
-<td width="25%" align="center"><h3>4</h3><sub>UI fixes</sub></td>
+<td width="25%" align="center"><b>29</b><br><sub>changes</sub></td>
+<td width="25%" align="center"><b>18</b><br><sub>UI</sub></td>
+<td width="25%" align="center"><b>7</b><br><sub>macOS integration</sub></td>
+<td width="25%" align="center"><b>4</b><br><sub>UI fixes</sub></td>
 </tr>
 </table>
 </div>
