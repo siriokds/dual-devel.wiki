@@ -1,6 +1,6 @@
-<p align="center"><a href="https://github.com/siriokds/dual-devel/wiki"><img src="https://raw.githubusercontent.com/wiki/siriokds/dual-devel/images/dual-icon.png" alt="Dual" width="72"></a></p>
+<a href="https://github.com/siriokds/dual-devel/wiki"><img src="https://raw.githubusercontent.com/wiki/siriokds/dual-devel/images/dual-icon.png" alt="Dual" width="52" align="left"></a>
 
-<p align="center"><b>Dual</b><br><sub>Just another file manager</sub></p>
+**Dual**<br><sub>Just another file manager</sub>
 
 ---
 
