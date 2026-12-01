@@ -1,0 +1,1 @@
+<p align="center"><sub><b>Dual</b> — just another file manager &nbsp;·&nbsp; <a href="https://github.com/siriokds/dual-devel/wiki">Home</a> &nbsp;·&nbsp; <a href="https://github.com/siriokds/dual-devel/wiki/What's-New">What's New</a></sub></p>
