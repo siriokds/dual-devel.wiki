@@ -6,6 +6,11 @@
 
 **<a href="https://github.com/siriokds/dual-devel/wiki">Home</a>**
 
+**User guide · Manuale**
+
+- [Copy files](https://github.com/siriokds/dual-devel/wiki/Copy-files)
+- [Copiare file](https://github.com/siriokds/dual-devel/wiki/Copiare-file)
+
 **<a href="https://github.com/siriokds/dual-devel/wiki/What's-New">What's New</a>**
 
 - <a href="https://github.com/siriokds/dual-devel/wiki/What's-New#2100--december-1-2026">2.10.0</a> <sub>latest</sub>
