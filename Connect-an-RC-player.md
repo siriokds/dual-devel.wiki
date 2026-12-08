@@ -2,7 +2,7 @@
 
 ## Dual plays music in a separate player
 
-From version 2.11.0 Dual no longer plays audio files itself. When you press **F3** on a music file, Dual hands it to an **RC player**: a separate app that speaks **Player RC**, the remote-control language of Dual. Dual tells the player what to play, and the player plays it in its own window, with its own audio engines.
+Dual does not play audio files itself. When you press **F3** on a music file, Dual hands it to an **RC player**: a separate app that speaks **Player RC**, the remote-control language of Dual. Dual tells the player what to play, and the player plays it in its own window, with its own audio engines.
 
 Any app that speaks Player RC will do. Ours is **Dual Player**. You connect it once, in Dual's settings.
 
@@ -20,13 +20,13 @@ Any app that speaks Player RC will do. Ours is **Dual Player**. You connect it o
 </p>
 
 4. Dual checks the app at once. The box becomes a card with the player's icon, its name and a green **Player RC · audio** badge.
-5. Click **Test Connection**. Dual starts Dual Player and connects to it: the green line **Started and connected: Dual Player 0.1.0** says it works.
+5. Click **Test Connection**. Dual starts Dual Player and connects to it: the green line **Started and connected**, with the player's name, says it works.
 6. Click **OK** to save.
 
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/siriokds/dual-devel/images/connect-player-connected-light.png">
-<img src="https://raw.githubusercontent.com/wiki/siriokds/dual-devel/images/connect-player-connected-dark.png" alt="Settings, External RC player: the Dual Player card with the green badge and, under Test Connection, the green line Started and connected: Dual Player 0.1.0" width="85%">
+<img src="https://raw.githubusercontent.com/wiki/siriokds/dual-devel/images/connect-player-connected-dark.png" alt="Settings, External RC player: the Dual Player card with the green badge and, under Test Connection, the green line Started and connected" width="85%">
 </picture>
 </p>
 
