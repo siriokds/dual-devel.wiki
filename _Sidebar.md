@@ -15,6 +15,6 @@
 
 **<a href="https://github.com/siriokds/dual-devel/wiki/What's-New">What's New</a>**
 
-- <a href="https://github.com/siriokds/dual-devel/wiki/What's-New#2100--december-1-2026">2.10.0</a> <sub>latest</sub>
-- <a href="https://github.com/siriokds/dual-devel/wiki/What's-New#290--november-28-2026">2.9.0</a>
+- <a href="https://github.com/siriokds/dual-devel/wiki/What's-New#2110--december-8-2026">2.11.0</a> <sub>latest</sub>
+- <a href="https://github.com/siriokds/dual-devel/wiki/What's-New#2100--december-2-2026">2.10.0</a>
 - <a href="https://github.com/siriokds/dual-devel/wiki/What's-New">All versions</a>

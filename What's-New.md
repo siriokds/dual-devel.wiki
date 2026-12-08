@@ -1,10 +1,92 @@
 <p align="center"><b>Release notes, newest first.</b></p>
 
-<p align="center"><sub><a href="#2100--december-1-2026">2.10.0</a> &nbsp;·&nbsp; <a href="#290--november-28-2026">2.9.0</a> &nbsp;·&nbsp; <a href="#283--november-25-2026">2.8.3</a> &nbsp;·&nbsp; <a href="#282--november-24-2026">2.8.2</a> &nbsp;·&nbsp; <a href="#281--november-23-2026">2.8.1</a> &nbsp;·&nbsp; <a href="#280--november-22-2026">2.8.0</a> &nbsp;·&nbsp; <a href="#270--november-20-2026">2.7.0</a> &nbsp;·&nbsp; <a href="#262--november-18-2026">2.6.2</a> &nbsp;·&nbsp; <a href="#261--november-16-2026">2.6.1</a> &nbsp;·&nbsp; <a href="#260--november-15-2026">2.6.0</a> &nbsp;·&nbsp; <a href="#250--november-12-2026">2.5.0</a> &nbsp;·&nbsp; <a href="#241--october-30-2026">2.4.1</a> &nbsp;·&nbsp; <a href="#240--october-30-2026">2.4.0</a> &nbsp;·&nbsp; <a href="#235--october-27-2026">2.3.5</a> &nbsp;·&nbsp; <a href="#230--october-25-2026">2.3.0</a> &nbsp;·&nbsp; <a href="#220--october-25-2026">2.2.0</a> &nbsp;·&nbsp; <a href="#210--october-23-2026">2.1.0</a> &nbsp;·&nbsp; <a href="#200--october-19-2026">2.0.0</a></sub></p>
+<p align="center"><sub><a href="#2110--december-8-2026">2.11.0</a> &nbsp;·&nbsp; <a href="#2102--december-2-2026">2.10.2</a> &nbsp;·&nbsp; <a href="#2101--december-2-2026">2.10.1</a> &nbsp;·&nbsp; <a href="#2100--december-2-2026">2.10.0</a> &nbsp;·&nbsp; <a href="#290--november-28-2026">2.9.0</a> &nbsp;·&nbsp; <a href="#283--november-25-2026">2.8.3</a> &nbsp;·&nbsp; <a href="#282--november-24-2026">2.8.2</a> &nbsp;·&nbsp; <a href="#281--november-23-2026">2.8.1</a> &nbsp;·&nbsp; <a href="#280--november-22-2026">2.8.0</a> &nbsp;·&nbsp; <a href="#270--november-20-2026">2.7.0</a> &nbsp;·&nbsp; <a href="#262--november-18-2026">2.6.2</a> &nbsp;·&nbsp; <a href="#261--november-16-2026">2.6.1</a> &nbsp;·&nbsp; <a href="#260--november-15-2026">2.6.0</a> &nbsp;·&nbsp; <a href="#250--november-12-2026">2.5.0</a> &nbsp;·&nbsp; <a href="#241--october-30-2026">2.4.1</a> &nbsp;·&nbsp; <a href="#240--october-30-2026">2.4.0</a> &nbsp;·&nbsp; <a href="#235--october-27-2026">2.3.5</a> &nbsp;·&nbsp; <a href="#230--october-25-2026">2.3.0</a> &nbsp;·&nbsp; <a href="#220--october-25-2026">2.2.0</a> &nbsp;·&nbsp; <a href="#210--october-23-2026">2.1.0</a> &nbsp;·&nbsp; <a href="#200--october-19-2026">2.0.0</a></sub></p>
 
 ---
 
-## 2.10.0 — December 1, 2026
+## 2.11.0 — December 8, 2026
+
+### 🎵 Dual now plays with Dual Player!
+
+The audio part has been split out of Dual and
+[moved into Dual Player](https://github.com/siriokds/dual-devel/wiki/Connect-an-RC-player),
+a separate app: F3 on a music file plays it there.
+
+Dual Player plays audio files (WAV, AIFF, MP3, FLAC, M4A), tracker modules (MOD, XM, IT, S3M),
+the music of the Amiga, AdLib (with sixteen more formats: Digital-FM, Surprise! Adlib Tracker,
+XMS-Tracker and others), Commodore 64 and Atari ST, that of consoles (NES, SNES, Mega Drive, Game
+Boy and others) and MIDI.
+
+Dual no longer loads, checks or updates audio plugins: in Settings audio is a single group, Audio,
+with the External RC player and the VST plug-ins.
+
+### More new in Dual
+
+1. **🌐 Network Disks… (Go, ⌘K):** connects and disconnects network shares without going through
+   the Finder, with the same list of favourite servers as the Mac.
+2. **⏏️ Eject on network disks too**, in the disks menu. The disks icon turns green with a network
+   disk mounted as well.
+3. **📦 Archives: more of them open, and Compress makes more of them**
+   - **Before:** a lone `.gz`, `.bz2` or `.xz` did not open, and `.jar`, `.ipa`, `.tbz`, `.txz` and
+     the like opened only with their own app.
+   - **Now:** Return enters them, and the lone compressed file is copied out with F5. An archive
+     inside an archive opens with its app instead of showing an empty folder.
+   - **Limitation:** read only.
+   - **Compress** also creates 7z, tar, tar.gz, tar.bz2 and tar.xz, besides ZIP.
+4. **⌘Return like F3 (on the Mac):** opens the file in Dual's viewer, without the function keys.
+5. **📋 A file's path in Change Directory:** pasting a path that goes down to the file, Dual goes to
+   its folder, puts the cursor on the file and opens it like F3. It also works from the path bar
+   and from "Paste path from clipboard".
+6. **🖼️ Choose the icons of image and music files** (Settings ▸ General ▸ Panels): the viewer ones
+   (the photo, the note: as before), always the system ones (the icon of the app that opens the
+   file), or the viewer ones only where no app opens that type (instead of the blank sheet).
+
+### Fixes
+
+- Files with accented names inside a 7z or a `.jar` now show up.
+- The panel on a detached network disk no longer keeps the old listing.
+- **Files dragged from the Finder onto a panel:** Dual copies when the system asks for a copy (⌥,
+  or from another disk); before, it always offered to move. And after a copy the Finder no longer
+  takes the icon back.
+
+### Good to know
+
+- **The configuration file changes.** The new AdLib extensions are added to the F3 rule only where
+  missing, those Dual Player does not play leave the default rules, and the icons of image and music files stay the viewer ones: a choice already made
+  stays. The previous Dual reads it but no longer saves it.
+
+---
+
+## 2.10.2 — December 2, 2026
+
+### Fixes
+
+- **🏷️ Folders with a Mac drawing, such as Documents, take the tag's colour too**
+  - **Before:** in 2.10.1 a folder such as Documents, coloured in the Finder with a tag, stayed light blue.
+  - **Now:** it has the colour of the tag and its drawing, as in the Finder, and updates by itself. A folder
+    with its own image keeps it.
+  - **Limitation:** Mac only; not on network disks and servers, nor in the tabs.
+
+---
+
+## 2.10.1 — December 2, 2026
+
+A release for the **Finder's tags**.
+
+### Fixes
+
+- **🏷️ Coloured folders and tagged files, as in the Finder**
+  - **Before:** a folder coloured in the Finder with a tag was light blue in Dual, and tagged files
+    looked like all the others.
+  - **Now:** the folder has the colour of its last tag, and the file a dot of that colour at the bottom
+    right of its icon, on iCloud too. The symbol and the emoji of "Customize Folder…" show as well. When
+    a tag changes in the Finder, the panel updates by itself; a folder with its own image keeps it.
+  - **Limitation:** Mac only; not on network disks and servers, nor in the tabs. In a folder with a
+    great many tags some rows take their colour a moment later.
+
+---
+
+## 2.10.0 — December 2, 2026
 
 <p align="center">
 <picture>
@@ -16,14 +98,14 @@
 
 A release for **clearer menus**, for **working even without the panels window** and for **Dual
 working together with the Mac**: the Dock, notifications, the Finder, Share and Spotlight.
-**29 changes.**
+**30 changes.**
 
 <div align="center">
 <table>
 <tr>
-<td width="25%" align="center"><b>29</b><br><sub>changes</sub></td>
+<td width="25%" align="center"><b>30</b><br><sub>changes</sub></td>
 <td width="25%" align="center"><b>18</b><br><sub>UI</sub></td>
-<td width="25%" align="center"><b>7</b><br><sub>macOS&nbsp;integration</sub></td>
+<td width="25%" align="center"><b>8</b><br><sub>macOS&nbsp;integration</sub></td>
 <td width="25%" align="center"><b>4</b><br><sub>UI&nbsp;fixes</sub></td>
 </tr>
 </table>
@@ -162,18 +244,29 @@ working together with the Mac**: the Dock, notifications, the Finder, Share and 
     <br><sub>Spotlight mode on: what the index cannot do is turned off</sub>
     </p>
 
+26. **☕ No sleep during long jobs**
+    - **Before:** during a long copy the Mac could go to sleep and stop it.
+    - **Now:** while Dual works (copy, move, extract, delete, compress) it keeps the Mac awake until it
+      is done; if the job is long the window says so: "Long job, preventing sleep". Turn it off in
+      Settings ▸ File Operations ▸ "Prevent sleep during long operations".
+    - **Limitation:** Mac only. Closing the lid, choosing Sleep from the Apple menu or a low battery
+      still put it to sleep; the display turns off as usual.
+
 ### UI fixes
 
-26. **The Mac's blue ring** is back in the boxes of the windows: you see at once where you are typing.
-27. With a viewer or another window in front, the panel items are greyed out and keys like F8 no
+27. **The Mac's blue ring** is back in the boxes of the windows: you see at once where you are typing.
+28. With a viewer or another window in front, the panel items are greyed out and keys like F8 no
     longer act on the files of the panel underneath.
-28. There is a single Window menu (before, there was also an English "Window") and it lists the open
+29. There is a single Window menu (before, there was also an English "Window") and it lists the open
     windows.
-29. In the dark theme the selected row of a list stays readable when the list does not have the focus
+30. In the dark theme the selected row of a list stays readable when the list does not have the focus
     (before, black text on dark grey, for example in Find Files with a menu open).
 
 ### Good to know
 
+- The configuration file moves to version 30 (closing the panels window, the Find Files window,
+  notifications, sleep); your choices stay. An earlier version of Dual still reads it, but no longer
+  saves it.
 - The settings file (`settings.json`) moves to version 3, for Spotlight mode. If you go back to an
   earlier version of Dual, the changes you make to the settings are not saved.
 

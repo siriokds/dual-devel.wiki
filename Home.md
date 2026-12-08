@@ -9,7 +9,7 @@
   <a href="#at-home-on-the-mac"><b>At home on the Mac</b></a>
 </p>
 
-<p align="center"><sub>Mac with Apple silicon &nbsp;·&nbsp; macOS 26 or later &nbsp;·&nbsp; latest version: <a href="https://github.com/siriokds/dual-devel/wiki/What's-New#2100--december-1-2026">2.10.0</a></sub></p>
+<p align="center"><sub>Mac with Apple silicon &nbsp;·&nbsp; macOS 26 or later &nbsp;·&nbsp; latest version: <a href="https://github.com/siriokds/dual-devel/wiki/What's-New#2110--december-8-2026">2.11.0</a></sub></p>
 
 <br>
 
@@ -114,4 +114,4 @@ the menu bar: File, Edit, View, Go, Tools, Window, Help.
 
 ---
 
-<p align="center"><a href="https://github.com/siriokds/dual-devel/wiki/What's-New"><b>What's New</b></a> &nbsp;—&nbsp; the release notes, newest first, with the pictures of the latest version</p>
+<p align="center"><a href="https://github.com/siriokds/dual-devel/wiki/What's-New"><b>What's New</b></a> &nbsp;—&nbsp; the release notes, newest first</p>
