@@ -10,6 +10,8 @@
 
 - [Copy files](https://github.com/siriokds/dual-devel/wiki/Copy-files)
 - [Copiare file](https://github.com/siriokds/dual-devel/wiki/Copiare-file)
+- [Connect an RC player](https://github.com/siriokds/dual-devel/wiki/Connect-an-RC-player)
+- [Collegare un player RC](https://github.com/siriokds/dual-devel/wiki/Collegare-un-player-RC)
 
 **<a href="https://github.com/siriokds/dual-devel/wiki/What's-New">What's New</a>**
 
