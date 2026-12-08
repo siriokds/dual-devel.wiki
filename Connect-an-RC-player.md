@@ -2,7 +2,7 @@
 
 ## Dual plays music in a separate player
 
-Dual does not play audio files itself. When you press **F3** on a music file, Dual hands it to an **RC player**: a separate app that speaks **Player RC**, the remote-control language of Dual. Dual tells the player what to play, and the player plays it in its own window, with its own audio engines.
+From version 2.11.0 Dual no longer plays audio files itself. When you press **F3** on a music file, Dual hands it to an **RC player**: a separate app that speaks **Player RC**, the remote-control language of Dual. Dual tells the player what to play, and the player plays it in its own window, with its own audio engines.
 
 Any app that speaks Player RC will do. Ours is **Dual Player**. You connect it once, in Dual's settings.
 

@@ -2,7 +2,7 @@
 
 ## Dual suona la musica in un player a parte
 
-Dual non suona da sé i file audio. Quando premi **F3** su un file di musica, Dual lo passa a un **player RC**: un'app a parte che parla **Player RC**, la lingua di Dual per comandare un player a distanza. Dual dice al player che cosa suonare, e il player lo suona nella sua finestra, con i suoi motori audio.
+Dalla versione 2.11.0 Dual non suona più da sé i file audio. Quando premi **F3** su un file di musica, Dual lo passa a un **player RC**: un'app a parte che parla **Player RC**, la lingua di Dual per comandare un player a distanza. Dual dice al player che cosa suonare, e il player lo suona nella sua finestra, con i suoi motori audio.
 
 Va bene qualunque app che parla Player RC. La nostra è **Dual Player**. La colleghi una volta sola, nelle impostazioni di Dual.
 
